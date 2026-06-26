@@ -1,3 +1,9 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/VitaliySkripnikov/picoinproject-site/main/assets/logo.png"
+       alt="PICoin Logo"
+       width="180">
+</p>
+
 # Welcome to the PICoin Wiki
 
 ## A Long-Term Investment Project
