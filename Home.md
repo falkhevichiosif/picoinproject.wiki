@@ -6,7 +6,7 @@
        width="180">
 </p>
 
-# Welcome to the PICoin Wiki
+<h2 align="center"># Welcome to the PICoin Wiki</h2>
 
 ## A Long-Term Investment Project
 
