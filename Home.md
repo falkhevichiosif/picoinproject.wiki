@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/VitaliySkripnikov/picoinproject-site/main/assets/logo.png"
+  <img src="https://github.com/falkhevichiosif/picoinproject/blob/main/assets/logo.png"
        alt="PICoin Logo"
        width="180">
 </p>
