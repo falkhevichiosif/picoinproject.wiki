@@ -73,8 +73,8 @@ Together we can build a project based on openness, trust, and long-term thinking
 ---
 **Quick Links**
 
-🌐 Website — https://picoinproject.org
-📄 White Paper
-📚 Documentation
-💻 GitHub Repository
+* 🌐 Website — https://picoinproject.org
+* 📄 White Paper
+* 📚 Documentation
+* 💻 GitHub Repository
 
