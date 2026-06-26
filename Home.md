@@ -70,3 +70,14 @@ Questions, ideas, and constructive feedback are always welcome.
 
 Together we can build a project based on openness, trust, and long-term thinking.
 
+---
+**Quick Links**
+
+🌐 Website
+
+📄 White Paper
+
+📚 Documentation
+
+💻 GitHub Repository
+
