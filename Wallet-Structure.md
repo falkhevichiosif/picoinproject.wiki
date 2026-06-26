@@ -8,14 +8,13 @@
 <div class="TyagGW_tableContainer"><div tabindex="-1" class="group TyagGW_tableWrapper flex flex-col-reverse w-fit">
 Wallet | Purpose
 -- | --
-Issuer | Creates the PIC asset. Does not participate in daily operations.
-ICO | Holds the initial allocation for the public token sale.
-Treasury | Main treasury wallet used for long-term distribution of PIC.
-MyTeam | Team allocation for development and long-term incentives.
-Volunteers | Rewards for volunteers and community contributors.
-Org | Operational expenses, partnerships, legal and administrative activities.
-Reserve | Strategic reserve for future needs and emergency situations.
-
+Issuer
+├── ICO
+├── Treasury
+├── MyTeam
+├── Volunteers
+├── Org
+└── Reserve
 </div></div>
 <hr data-start="1097" data-end="1100">
 <h2 data-section-id="1dxqsnq" data-start="1102" data-end="1124">Security Principles</h2>
