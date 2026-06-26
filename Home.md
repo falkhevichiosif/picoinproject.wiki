@@ -1,12 +1,16 @@
 <h2 align="center">Pension Investing Coin</h2>
 
 <p align="center">
-  <img src="https://github.com/falkhevichiosif/picoinproject/blob/main/assets/logo.png"
+  <img src="https://raw.githubusercontent.com/falkhevichiosif/picoinproject/main/assets/logo.png"
        alt="PICoin Logo"
        width="180">
 </p>
 
+<br>
+
 <h1 align="center">Welcome to the PICoin Wiki</h1>
+
+<p align="center"><em>Think in decades, not days.</em></p>
 
 ## A Long-Term Investment Project
 
