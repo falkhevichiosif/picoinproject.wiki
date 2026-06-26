@@ -1,4 +1,8 @@
 <p align="center">
+<strong>Pension Investing Coin</strong>
+</p>
+
+<p align="center">
   <img src="https://github.com/falkhevichiosif/picoinproject/blob/main/assets/logo.png"
        alt="PICoin Logo"
        width="180">
