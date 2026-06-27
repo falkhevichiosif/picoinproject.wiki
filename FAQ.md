@@ -18,10 +18,10 @@ Why was Stellar chosen?
 
 Stellar provides:
 
-Fast transactions
-Very low fees
-High reliability
-Easy wallet support
+* Fast transactions
+* Very low fees
+* High reliability
+* Easy wallet support
 
 This makes it suitable for users without technical experience.
 
