@@ -60,7 +60,6 @@ PICoin is not:
 * a guarantee of profit.
 
 ---
-
 ## Open Project
 
 PICoin is developed openly.
@@ -69,9 +68,14 @@ Its documentation, development progress, and technical information are publicly 
 
 ---
 
-## Continue Reading
+## Quick Links
 
-* [[Core Idea]]
-* [[Vision]]
-* [[How It Works]]
-* [[Tokenomics]]
+* 🌐 Website
+* 📄 White Paper
+* 📚 GitHub Wiki
+* 💻 GitHub Repository
+
+---
+
+← [[Home]] | [[Core Idea]] →
+
