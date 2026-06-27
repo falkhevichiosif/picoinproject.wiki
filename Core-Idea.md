@@ -79,3 +79,5 @@ The core idea of PICoin is simple:
 > Build a transparent long-term investment project that gives everyone an opportunity to participate in the growth of the global economy.
 
 Everything else in the project is designed to support this goal.
+
+← `[[About PICoin]]` | `[[Vision]]` →  
