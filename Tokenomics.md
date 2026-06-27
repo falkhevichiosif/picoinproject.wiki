@@ -134,11 +134,11 @@ The PICoin economy is based on several simple principles:
 
 # See Also
 
--   Home
--   About PICoin
--   Core Idea
--   Vision
--   How It Works
--   Wallet Structure
--   Roadmap
--   FAQ
+- [[Home]]
+- [[About PICoin]]
+- [[Core Idea]]
+- [[Vision]]
+- [[How It Works]]
+- [[Wallet Structure]]
+- [[Roadmap]]
+- [[FAQ]]
