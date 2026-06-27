@@ -1,11 +1,144 @@
-<html><head></head><body><h1>Tokenomics</h1><h2>Overview</h2><p>PICoin is designed with a transparent and predictable economic model.</p><p>The goal of the tokenomics is not speculation, but the creation of a long-term digital asset that supports the sustainable growth of the PICoin ecosystem.</p><p>Every token has a defined purpose.</p><hr><h1>Total Supply</h1><p><strong>Maximum Supply</strong></p><p><strong>750,000,000,000 PIC</strong></p><p>No additional tokens can ever be created beyond this amount.</p><hr><h1>Token Distribution</h1>
-Wallet | Allocation
--- | --
-Stellar ICO | 300B PIC
-Stellar Treasury | 300B PIC
-Stellar MyTeam | 75B PIC
-Stellar Volunteers | 10B PIC
-Stellar Org | 10B PIC
-Stellar Reserve | 55B PIC
+# Tokenomics
 
-<hr><h1>Treasury</h1><p>The Treasury wallet supports the long-term development of the project.</p><p>Treasury tokens are intended to be released gradually over time to support the sustainable growth of the PICoin ecosystem.</p><p>They may be used for:</p><ul><li><p>ecosystem growth</p></li><li><p>partnerships</p></li><li><p>community programs</p></li><li><p>future development</p></li><li><p>liquidity initiatives</p></li></ul><p>The release schedule is determined by the project's long-term strategy.</p><hr><h1>ICO Allocation</h1><p>The ICO allocation is intended to form the initial capital of the project.</p><p>Funds raised during the ICO are planned to support:</p><ul><li><p>legal and regulatory compliance</p></li><li><p>infrastructure</p></li><li><p>software development</p></li><li><p>operational expenses</p></li><li><p>strategic growth</p></li></ul><hr><h1>Team Allocation</h1><p>The Team allocation supports the long-term contributors responsible for building and maintaining the PICoin project.</p><p>This includes:</p><ul><li><p>software developers</p></li><li><p>researchers</p></li><li><p>designers</p></li><li><p>project management</p></li><li><p>long-term contributors</p></li></ul><hr><h1>Community</h1><p>Community participation is an important part of the project.</p><p>Volunteer allocations may reward contributors who support documentation, translations, education, testing, and community growth.</p><hr><h1>Reserve</h1><p>The Reserve wallet provides additional stability for the ecosystem.</p><p>It is intended for exceptional strategic needs that support the long-term stability of the PICoin ecosystem.</p><hr><h1>Transparency</h1><p>All primary wallets are publicly visible on the Stellar blockchain.</p><p>Anyone can independently verify token balances and transactions, making transparency one of the fundamental principles of PICoin.</p><hr><h1>Economic Principles</h1><p>The PICoin economy is based on several simple principles:</p><ul><li><p>Fixed maximum supply</p></li><li><p>Transparent distribution</p></li><li><p>Public blockchain verification</p></li><li><p>Long-term ecosystem development</p></li><li><p>Responsible treasury management</p></li><li><p>Long-term investment philosophy</p></li></ul><hr><h1>See Also</h1><ul><li><p>Home</p></li><li><p>About PICoin</p></li><li><p>Core Idea</p></li><li><p>Vision</p></li><li><p>How It Works</p></li><li><p>Wallet Structure</p></li><li><p>Roadmap</p></li><li><p>FAQ</p></li></ul></body></html>
+## Overview
+
+PICoin is designed with a transparent and predictable economic model.
+
+The goal of the tokenomics is not speculation, but the creation of a
+long-term digital asset that supports the sustainable growth of the
+PICoin ecosystem.
+
+Every token has a defined purpose.
+
+------------------------------------------------------------------------
+
+# Total Supply
+
+**Maximum Supply**
+
+**750,000,000,000 PIC**
+
+No additional tokens can ever be created beyond this amount.
+
+------------------------------------------------------------------------
+
+## Token Distribution
+
+The total supply of PIC is allocated across six dedicated Stellar
+wallets.
+
+**Total Supply:** **750,000,000,000 PIC**
+
+  Allocation               Amount
+  -------------------- ----------
+  Stellar ICO            300B PIC
+  Stellar Treasury       300B PIC
+  Stellar MyTeam          75B PIC
+  Stellar Volunteers      10B PIC
+  Stellar Org             10B PIC
+  Stellar Reserve         55B PIC
+
+Each allocation serves a specific role within the PICoin ecosystem. The
+purpose of every wallet is described in the following sections.
+
+------------------------------------------------------------------------
+
+# Treasury
+
+The Treasury wallet supports the long-term development of the project.
+
+Treasury tokens are intended to be released gradually over time to
+support the sustainable growth of the PICoin ecosystem.
+
+They may be used for:
+
+-   ecosystem growth
+-   partnerships
+-   community programs
+-   future development
+-   liquidity initiatives
+
+The release schedule is determined by the project's long-term strategy.
+
+------------------------------------------------------------------------
+
+# ICO Allocation
+
+The ICO allocation is intended to form the initial capital of the
+project.
+
+Funds raised during the ICO are planned to support:
+
+-   legal and regulatory compliance
+-   infrastructure
+-   software development
+-   operational expenses
+-   strategic growth
+
+------------------------------------------------------------------------
+
+# Team Allocation
+
+The Team allocation supports the long-term contributors responsible for
+building and maintaining the PICoin project.
+
+This includes:
+
+-   software developers
+-   researchers
+-   designers
+-   project management
+-   long-term contributors
+
+------------------------------------------------------------------------
+
+# Community
+
+Community participation is an important part of the project.
+
+Volunteer allocations may reward contributors who support documentation,
+translations, education, testing, and community growth.
+
+------------------------------------------------------------------------
+
+# Reserve
+
+The Reserve wallet provides additional stability for the ecosystem.
+
+It is intended for exceptional strategic needs that support the
+long-term stability of the PICoin ecosystem.
+
+------------------------------------------------------------------------
+
+# Transparency
+
+All primary wallets are publicly visible on the Stellar blockchain.
+
+Anyone can independently verify token balances and transactions, making
+transparency one of the fundamental principles of PICoin.
+
+------------------------------------------------------------------------
+
+# Economic Principles
+
+The PICoin economy is based on several simple principles:
+
+-   Fixed maximum supply
+-   Transparent distribution
+-   Public blockchain verification
+-   Long-term ecosystem development
+-   Responsible treasury management
+-   Long-term investment philosophy
+
+------------------------------------------------------------------------
+
+# See Also
+
+-   Home
+-   About PICoin
+-   Core Idea
+-   Vision
+-   How It Works
+-   Wallet Structure
+-   Roadmap
+-   FAQ
