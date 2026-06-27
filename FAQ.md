@@ -92,12 +92,12 @@ Where can I learn more?
 
 Start with these pages:
 
-About PICoin
-Core Idea
-Vision
-How It Works
-Tokenomics
-Wallet Structure
-Roadmap
+* About PICoin
+ * Core Idea
+* Vision
+* How It Works
+* Tokenomics
+* Wallet Structure
+* Roadmap
 
 Last updated: June 2026
