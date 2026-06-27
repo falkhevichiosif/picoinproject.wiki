@@ -86,11 +86,15 @@ thinking.
 
 ------------------------------------------------------------------------
 
+...
+
 ## Quick Links
 
--   🌐 Website
--   📄 White Paper
--   📚 GitHub Wiki
--   💻 GitHub Repository
+- 🌐 Website
+- 📄 White Paper
+- 📚 GitHub Wiki
+- 💻 GitHub Repository
+
+---
 
 → [[About PICoin]]
