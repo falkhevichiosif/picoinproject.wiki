@@ -2,9 +2,12 @@
 
 Version 1.0
 
-The Style Guide is the writing standard for the PICoin project.
+The Style Guide defines the writing standards for the PICoin project.
 
-All PICoin documentation should follow these guidelines to ensure clarity, consistency, and readability.
+It is intended for project maintainers, contributors, translators, and anyone creating or editing PICoin documentation.
+
+Following these guidelines helps keep all project materials clear, consistent, and easy to understand.
+
 
 ---
 
