@@ -37,12 +37,12 @@ How are the tokens distributed?
 
 The supply is divided between:
 
-ICO
-Treasury
-Team
-Volunteers
-Organization
-Reserve
+* ICO
+* Treasury
+* Team
+* Volunteers
+* Organization
+* Reserve
 
 See the Tokenomics page for details.
 
