@@ -41,12 +41,12 @@ The long-term goal of PICoin is to build a trusted investment ecosystem where pe
 
 ## Related Pages
 
-* Home
-* About PICoin
-* Core Idea
-* How It Works
-* Tokenomics
-* Wallet Structure
-* Roadmap
-* FAQ
-* Documentation Index
+- [[Home]]
+- [[About PICoin]]
+- [[Core Idea]]
+- [[How It Works]]
+- [[Tokenomics]]
+- [[Wallet Structure]]
+- [[Roadmap]]
+- [[FAQ]]
+- [[Documentation Index]]
