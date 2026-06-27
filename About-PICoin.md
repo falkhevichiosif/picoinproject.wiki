@@ -41,11 +41,11 @@ What PICoin is NOT
 
 PICoin is not:
 
-a meme coin;
-a pump-and-dump project;
-a get-rich-quick scheme;
-financial advice;
-a guarantee of profit.
+- a meme coin;
+- a pump-and-dump project;
+- a get-rich-quick scheme;
+- financial advice;
+- a guarantee of profit.
 Open Project
 
 PICoin is developed openly.
