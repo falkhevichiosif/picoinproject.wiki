@@ -88,16 +88,14 @@ The project does not guarantee income or investment returns.
 
 Like any investment-related asset, participation involves risk.
 
-Where can I learn more?
+## Where can I learn more?
 
-Start with these pages:
-
-* About PICoin
- * Core Idea
-* Vision
-* How It Works
-* Tokenomics
-* Wallet Structure
-* Roadmap
+- [[About PICoin]] — Project overview.
+- [[Core Idea]] — The main concept behind PICoin.
+- [[Vision]] — Long-term goals.
+- [[How It Works]] — How the ecosystem operates.
+- [[Tokenomics]] — Token distribution and economics.
+- [[Wallet Structure]] — Official Stellar wallets.
+- [[Roadmap]] — Development milestones.
 
 Last updated: June 2026
