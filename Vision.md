@@ -39,11 +39,16 @@ PICoin is guided by the following principles:
 
 The long-term goal of PICoin is to build a trusted investment ecosystem where people can steadily accumulate value over decades instead of relying on short-term market speculation.
 
+---
+
+← [[Core Idea]] | [[How It Works]] →
+
 ## Related Pages
 
 - [[Home]]
 - [[About PICoin]]
 - [[Core Idea]]
+- [[Vision]]
 - [[How It Works]]
 - [[Tokenomics]]
 - [[Wallet Structure]]
