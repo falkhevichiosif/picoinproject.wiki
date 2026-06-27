@@ -6,6 +6,8 @@ PICoin is built around one simple idea:
 
 **Everyone should have an opportunity to own a small share of the global economy through long-term investing.**
 
+PICoin exists to make this idea practical and accessible.
+
 The project aims to make investing simple, transparent, and accessible to everyone, regardless of financial experience or starting capital.
 
 Instead of focusing on short-term speculation, PICoin is designed for people who want to build financial security over many years.
@@ -32,6 +34,8 @@ PICoin offers a different approach.
 People can acquire PIC tokens, while the project gradually builds an investment portfolio using funds raised through the ICO.
 
 The long-term objective is to establish a professionally managed investment fund that invests in productive sectors of the global economy.
+
+This approach is intended to make long-term investing more accessible while maintaining transparency and responsible management.
 
 ---
 
