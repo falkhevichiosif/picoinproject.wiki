@@ -21,7 +21,7 @@ If you are new to the project, begin with these pages:
 
 ## White Paper
 
-* [[PICoin White Paper v1.0 (PDF)](https://github.com/falkhevichiosif/picoinproject/blob/main/docs/whitepaper/PICoin_White_Paper_v1.0_EN.pdf)](https://github.com/falkhevichiosif/picoinproject/blob/main/docs/whitepaper/PICoin_White_Paper_v1.0_EN.pdf)
+* [[PICoin White Paper v1.0](https://github.com/falkhevichiosif/picoinproject/blob/main/docs/whitepaper_en.md)](https://github.com/falkhevichiosif/picoinproject/blob/main/docs/whitepaper_en.md)
 
 ## Project Resources
 
