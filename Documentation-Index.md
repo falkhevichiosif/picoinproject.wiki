@@ -1,6 +1,6 @@
 # Documentation Index
 
-This page provides an overview of all PICoin documentation.
+This page serves as the central index for all PICoin documentation.
 
 ## Getting Started
 
@@ -11,24 +11,25 @@ If you are new to the project, begin with these pages:
 3. [[Vision]]
 4. [[How It Works]]
 
-## Documentation
+## Project Documentation
 
-- [[Tokenomics]]
-- [[Wallet Structure]]
-- [[Roadmap]]
-- [[FAQ]]
+* [[Home]]
+* [[Tokenomics]]
+* [[Wallet Structure]]
+* [[Roadmap]]
+* [[FAQ]]
 
 ## White Paper
 
-- [PICoin White Paper v1.0 (PDF)](https://github.com/falkhevichiosif/picoinproject/blob/main/docs/whitepaper/PICoin_White_Paper_v1.0_EN.pdf)
+* [[PICoin White Paper v1.0 (PDF)](https://github.com/falkhevichiosif/picoinproject/blob/main/docs/whitepaper/PICoin_White_Paper_v1.0_EN.pdf)](https://github.com/falkhevichiosif/picoinproject/blob/main/docs/whitepaper/PICoin_White_Paper_v1.0_EN.pdf)
 
 ## Project Resources
 
-- Website: https://picoinproject.org
-- GitHub Repository: https://github.com/falkhevichiosif/picoinproject
+* Website: https://picoinproject.org/
+* GitHub Repository: https://github.com/falkhevichiosif/picoinproject
 
 ## Current Version
 
-**PICoin Documentation v1.0**
+**Documentation Version: v1.0**
 
-The documentation will continue to evolve alongside the project.
+The documentation will be updated as the PICoin project continues to evolve.
