@@ -1,45 +1,51 @@
-Vision
+# Vision
 
 PICoin aims to make long-term investing accessible to everyone.
 
-We believe that every person, regardless of income or country, should have an opportunity to participate in the growth of the global economy.
+We believe that every person, regardless of income or country, should have the opportunity to participate in the growth of the global economy.
 
 Instead of trying to predict markets or trade every day, people should be able to invest regularly and patiently over many years.
 
-PICoin is designed as a simple bridge between individuals and diversified global investments.
+PICoin is designed to serve as a simple bridge between individuals and diversified global investments.
 
-Our Vision
+## Our Vision
 
 We envision a future where:
 
-Anyone can start investing with a small amount.
-Investing is simple and transparent.
-Long-term thinking is valued over speculation.
-Financial opportunities are available globally.
-Wealth grows together with the world economy.
-Why This Matters
+* Anyone can start investing with a small amount.
+* Investing is simple and transparent.
+* Long-term thinking is valued over short-term speculation.
+* Financial opportunities are accessible worldwide.
+* People's wealth grows alongside the global economy.
 
-Many people work hard throughout their lives but have limited access to long-term investment opportunities.
+## Why This Matters
 
-PICoin seeks to lower that barrier by creating a project focused on accessibility, transparency, and responsible investing.
+Millions of people work hard throughout their lives but have limited access to long-term investment opportunities.
 
-Principles
+PICoin seeks to lower that barrier by building a project based on accessibility, transparency, and responsible investing.
 
-PICoin follows several long-term principles:
+## Principles
 
-Simplicity
-Transparency
-Accessibility
-Diversification
-Long-term growth
-Global participation
-Long-Term Goal
+PICoin is guided by the following principles:
 
-The long-term goal of PICoin is to build a trusted investment ecosystem where people can steadily accumulate value over decades rather than rely on short-term market speculation.
+* Simplicity
+* Transparency
+* Accessibility
+* Diversification
+* Long-term growth
+* Global participation
 
-Related Pages
-Home
-About
-Core Idea
-Manifesto
-White Paper
+## Long-Term Goal
+
+The long-term goal of PICoin is to build a trusted investment ecosystem where people can steadily accumulate value over decades instead of relying on short-term market speculation.
+
+## Related Pages
+
+* Home
+* About PICoin
+* Core Idea
+* How It Works
+* Tokenomics
+* Wallet Structure
+* Roadmap
+* FAQ
