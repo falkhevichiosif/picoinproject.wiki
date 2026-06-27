@@ -26,12 +26,12 @@ The total supply is allocated among dedicated wallets, each serving a specific p
 
 These include:
 
-- ICO
-- Treasury
-- Team
-- Volunteers
-- Organization
-- Reserve
+* ICO
+* Treasury
+* Team
+* Volunteers
+* Organization
+* Reserve
 
 The allocation rules are defined in the project's Tokenomics.
 
@@ -67,10 +67,10 @@ The objective is to build a diversified portfolio of assets rather than focus on
 
 Over time, the ecosystem may continue to grow through:
 
-- new participants;
-- continued project development;
-- expansion of investment capital;
-- increasing transparency and public documentation.
+* new participants;
+* continued project development;
+* expansion of investment capital;
+* increasing transparency and public documentation.
 
 PICoin is designed for gradual, long-term development.
 
@@ -82,11 +82,11 @@ Transparency is one of the fundamental principles of PICoin.
 
 The project aims to make public:
 
-- wallet structure;
-- token distribution;
-- documentation;
-- development progress;
-- major project updates.
+* wallet structure;
+* token distribution;
+* documentation;
+* development progress;
+* major project updates.
 
 Open information allows anyone to understand how the ecosystem operates.
 
@@ -105,13 +105,4 @@ PICoin follows a simple long-term model:
 
 ---
 
-## Related Pages
-
-- [[Home]]
-- [[About PICoin]]
-- [[Core Idea]]
-- [[Vision]]
-- [[Tokenomics]]
-- [[Wallet Structure]]
-- [[Roadmap]]
-- [[FAQ]]
+← [[Vision]] | [[Tokenomics]] →
