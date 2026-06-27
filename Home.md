@@ -1,3 +1,4 @@
+```html
 <h2 align="center">Pension Investing Coin</h2>
 
 <p align="center">
@@ -12,17 +13,19 @@
 
 <p align="center"><em>Think in decades, not days.</em></p>
 
+---
+
 ## A Long-Term Investment Project
 
-PICoin is an open long-term investment project built on transparency, simplicity, and responsible financial thinking.
+PICoin is an open long-term investment project designed to make investing simple, transparent, and accessible to everyone.
 
-The project is designed for people who prefer to think in years and decades rather than days or weeks.
+The project is intended for people who prefer to think in years and decades rather than days or weeks.
 
-The word **"pension"** in the project concept does not mean that PICoin is intended only for retirement.
+The word **"pension"** does not mean that PICoin is intended only for retirement.
 
-Instead, it reflects a long-term investment horizon. PICoin may become part of personal savings, a family investment strategy, or a financial gift for future generations.
+Instead, it represents a long-term investment horizon. PICoin may become part of personal savings, a family investment strategy, or a financial gift for future generations.
 
-Imagine giving a child or grandchild a paper wallet containing PIC tokens. The value of such a gift is not only the tokens themselves but also the idea of patience, long-term planning, and financial responsibility.
+Imagine giving a child or grandchild a paper wallet containing PIC tokens. The real value of such a gift is not only the tokens themselves, but also the idea of patience, long-term thinking, and financial responsibility.
 
 ---
 
@@ -34,11 +37,11 @@ To make long-term investing understandable, transparent, and accessible to every
 
 ## Project Principles
 
-* Transparency
-* Simplicity
-* Long-term thinking
-* Responsible investing
-* Open documentation
+- Transparency
+- Simplicity
+- Long-term thinking
+- Responsible investing
+- Open documentation
 
 ---
 
@@ -46,21 +49,21 @@ To make long-term investing understandable, transparent, and accessible to every
 
 PICoin is currently in the concept and documentation stage.
 
-Before any public launch, the project focuses on developing clear documentation, transparent architecture, and open technical specifications.
+Before any public release, the project focuses on building clear documentation, transparent architecture, and open technical specifications.
 
 ---
 
 ## Explore the Documentation
 
-* Core Idea
-* Vision
-* How It Works
-* Tokenomics
-* Stellar Architecture
-* Wallet Structure
-* Roadmap
-* FAQ
-* Glossary
+- About PICoin
+- Core Idea
+- Vision
+- How It Works
+- Tokenomics
+- Wallet Structure
+- Roadmap
+- FAQ
+- Glossary
 
 ---
 
@@ -71,10 +74,11 @@ Questions, ideas, and constructive feedback are always welcome.
 Together we can build a project based on openness, trust, and long-term thinking.
 
 ---
-**Quick Links**
 
-* 🌐 Website — https://picoinproject.org
-* 📄 White Paper
-* 📚 Documentation
-* 💻 GitHub Repository
+## Quick Links
 
+- 🌐 Website
+- 📄 White Paper
+- 📚 GitHub Wiki
+- 💻 GitHub Repository
+```
