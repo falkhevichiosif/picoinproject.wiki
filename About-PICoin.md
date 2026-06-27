@@ -1,61 +1,61 @@
-What is PICoin?
+# About PICoin
 
-PICoin is an open financial project that aims to make long-term investing simple and accessible for everyone.
+## What is PICoin?
 
-The project is built around one idea:
+PICoin is an open financial project designed to make long-term investing simple, transparent, and accessible to everyone.
 
-Every person should be able to own a small share of the global economy.
+The project is based on a simple idea:
 
-PICoin is not designed for speculation or quick profits.
+> Every person should be able to own a small share of the global economy.
 
-Its purpose is to help people participate in long-term capital growth through a transparent and understandable investment model.
+PICoin is built for long-term participation rather than short-term speculation. Its goal is to provide an easy and understandable way to participate in global capital growth.
 
-Why PICoin?
-
-Millions of people have no practical access to diversified investing.
-
-Existing financial products are often:
-
-difficult to understand;
-expensive;
-limited by country;
-available only through traditional financial institutions.
-
-PICoin was created to reduce these barriers.
-
-Mission
+## Mission
 
 To make long-term investing accessible to anyone with an Internet connection.
 
-Vision
+## Vision
 
-A world where every person can gradually build financial security through global investment ownership.
+A world where every person can gradually build financial security through ownership in the global economy.
 
-Core Principles
-Transparency
-Simplicity
-Accessibility
-Long-term thinking
-Global participation
-What PICoin is NOT
+## Why PICoin?
+
+Many people have limited access to diversified investments because traditional financial products can be:
+
+* difficult to understand;
+* expensive;
+* restricted by country;
+* available only through traditional financial institutions.
+
+PICoin aims to reduce these barriers by offering a simple and transparent investment model.
+
+## Core Principles
+
+* Transparency
+* Simplicity
+* Accessibility
+* Long-term thinking
+* Global participation
+
+## What PICoin is NOT
 
 PICoin is not:
 
-- a meme coin;
-- a pump-and-dump project;
-- a get-rich-quick scheme;
-- financial advice;
-- a guarantee of profit.
-Open Project
+* a meme coin;
+* a pump-and-dump project;
+* a get-rich-quick scheme;
+* financial advice;
+* a guarantee of profit.
+
+## Open Project
 
 PICoin is developed openly.
 
-Documentation, updates and technical information are published publicly.
+Project documentation, updates, and technical information are published publicly. Community feedback is always welcome.
 
-Community feedback is welcome.
+## Continue Reading
 
-Next
-Core Idea
-Vision
-How It Works
-Tokenomics
+* [[Core Idea]]
+* [[Vision]]
+* [[How It Works]]
+* [[Tokenomics]]
