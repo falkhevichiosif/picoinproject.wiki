@@ -4,8 +4,7 @@
 
 PICoin is an open financial project that aims to make long-term investing simple and accessible for everyone.
 
-> **People invest in the future.**
-> **PICoin simply provides the tool.**
+It is designed for people who think in decades rather than days.
 
 The project is built around one simple idea:
 
