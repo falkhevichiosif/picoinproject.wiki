@@ -114,18 +114,6 @@ Like any investment-related asset, participation involves risk.
 
 ---
 
-## Where can I learn more?
-
-* [[About PICoin]] — Project overview.
-* [[Core Idea]] — The main concept behind PICoin.
-* [[Vision]] — Long-term goals.
-* [[How It Works]] — How the ecosystem operates.
-* [[Tokenomics]] — Token distribution and economics.
-* [[Wallet Structure]] — Official Stellar wallets.
-* [[Roadmap]] — Development milestones.
-
----
-
 ← [[Roadmap]] | [[Documentation Index]] →
 
 *Last updated: June 2026*
