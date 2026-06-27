@@ -25,8 +25,8 @@ If you are new to the project, begin with these pages:
 
 ## Project Resources
 
-* Website: https://picoinproject.org/
-* GitHub Repository: https://github.com/falkhevichiosif/picoinproject
+* [[Website](https://picoinproject.org/)](https://picoinproject.org)
+* [[GitHub Repository](https://github.com/falkhevichiosif/picoinproject)](https://github.com/falkhevichiosif/picoinproject)
 
 ## Current Version
 
