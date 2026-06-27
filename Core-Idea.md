@@ -80,4 +80,6 @@ The core idea of PICoin is simple:
 
 Everything else in the project is designed to support this goal.
 
-← `[[About PICoin]]` | `[[Vision]]` →  
+---
+
+← [[About PICoin]] | [[Vision]] →
