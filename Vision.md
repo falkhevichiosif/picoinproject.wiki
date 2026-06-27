@@ -1,6 +1,6 @@
 # Vision
 
-PICoin aims to make long-term investing accessible to everyone.
+PICoin envisions a future where long-term investing is accessible to everyone.
 
 We believe that every person, regardless of income or country, should have the opportunity to participate in the growth of the global economy.
 
@@ -20,7 +20,7 @@ We envision a future where:
 
 ## Why This Matters
 
-Millions of people work hard throughout their lives but have limited access to long-term investment opportunities.
+Millions of people work hard throughout their lives but never have the opportunity to benefit from long-term investing.
 
 PICoin seeks to lower that barrier by building a project based on accessibility, transparency, and responsible investing.
 
@@ -49,3 +49,4 @@ The long-term goal of PICoin is to build a trusted investment ecosystem where pe
 * Wallet Structure
 * Roadmap
 * FAQ
+* Documentation Index
