@@ -131,7 +131,9 @@ The PICoin economy is based on several simple principles:
 -   Long-term investment philosophy
 
 ------------------------------------------------------------------------
+---
 
+← [[How It Works]] | [[Wallet Structure]] →
 # See Also
 
 - [[Home]]
