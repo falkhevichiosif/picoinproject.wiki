@@ -11,7 +11,6 @@
 <h1 align="center">Welcome to the PICoin Wiki</h1>
 
 <p align="center"><em>Think in decades, not days.</em></p>
-```
 
 ------------------------------------------------------------------------
 
