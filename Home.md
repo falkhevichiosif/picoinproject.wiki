@@ -1,34 +1,16 @@
-```{=html}
-<h2 align="center">
-```
-Pension Investing Coin
-```{=html}
-</h2>
-```
-```{=html}
-<p align="center">
-```
-`<img src="https://raw.githubusercontent.com/falkhevichiosif/picoinproject/main/assets/logo.png"
-       alt="PICoin Logo"
-       width="180">`{=html}
-```{=html}
-</p>
-```
-`<br>`{=html}
+<h2 align="center">Pension Investing Coin</h2>
 
-```{=html}
-<h1 align="center">
-```
-Welcome to the PICoin Wiki
-```{=html}
-</h1>
-```
-```{=html}
 <p align="center">
-```
-`<em>`{=html}Think in decades, not days.`</em>`{=html}
-```{=html}
+  <img src="https://raw.githubusercontent.com/falkhevichiosif/picoinproject/main/assets/logo.png"
+       alt="PICoin Logo"
+       width="180">
 </p>
+
+<br>
+
+<h1 align="center">Welcome to the PICoin Wiki</h1>
+
+<p align="center"><em>Think in decades, not days.</em></p>
 ```
 
 ------------------------------------------------------------------------
