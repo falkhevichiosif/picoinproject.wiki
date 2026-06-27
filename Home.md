@@ -92,3 +92,5 @@ thinking.
 -   📄 White Paper
 -   📚 GitHub Wiki
 -   💻 GitHub Repository
+
+→ [[About PICoin]]
