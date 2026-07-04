@@ -103,23 +103,31 @@ Do not replace the domain name with the project name.
 
 # Terminology
 
-Use the same terms throughout the project.
+Use the same terms consistently throughout the project.
+
+Use **PICoin Project** when referring to the project, organization, website, documentation, or ecosystem.
+
+Use **PICoin** when referring to the project's digital asset.
+
+Use **PIC** only as the Stellar asset code.
 
 Always use:
 
-* PICoin
-* PICoin Project
-* Stellar Network
-* PIC asset
-* Issuer Wallet
-* ICO Wallet
-* Treasury
-* Reserve
-* White Paper
-* GitHub Wiki
-* stellar.toml
+- PICoin Project
+- PICoin
+- PIC
+- Stellar Network
+- Issuer Wallet
+- ICO Wallet
+- Treasury
+- Reserve
+- White Paper
+- GitHub Wiki
+- stellar.toml
 
 Avoid unnecessary synonyms for key project terms.
+
+Use the same terminology consistently across the GitHub Wiki, website, White Paper, README files, and all future project documentation.
 
 ---
 
