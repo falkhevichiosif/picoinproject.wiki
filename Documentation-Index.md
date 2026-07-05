@@ -24,10 +24,11 @@ If you are new to PICoin, begin with these pages:
 - [[Wallet Structure]]
 - [[Roadmap]]
 - [[FAQ]]
+- [[Glossary]]
 
 ## White Paper
 
-- [PICoin White Paper v1.0](https://github.com/falkhevichiosif/picoinproject/blob/main/docs/whitepaper_en.md)
+- [PICoin White Paper v1.0](https://github.com/falkhevichiosif/picoinproject/blob/main/docs/whitepaper.md)
 
 ## Project Resources
 
@@ -38,16 +39,16 @@ If you are new to PICoin, begin with these pages:
 
 **Documentation Version: v1.0**
 
-The documentation will be updated as the PICoin project continues to evolve.
+The documentation is continuously improved as the PICoin Project evolves.
 
 ---
 
 ## Quick Links
 
-- 🌐 Website
-- 📄 White Paper
-- 📚 GitHub Wiki
-- 💻 GitHub Repository
+- 🌐 Website — <https://picoinproject.org>
+- 📄 White Paper — <https://github.com/falkhevichiosif/picoinproject/blob/main/docs/whitepaper.md>
+- 📚 GitHub Wiki — <https://github.com/falkhevichiosif/picoinproject/wiki>
+- 💻 GitHub Repository — <https://github.com/falkhevichiosif/picoinproject>
 
 ---
 
