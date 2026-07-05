@@ -31,7 +31,7 @@ Traditional investing often requires knowledge, time, and significant capital.
 
 PICoin offers a different approach.
 
-In the future, people will be able to acquire PIC tokens, while the project intends to gradually build an investment portfolio using ICO proceeds.
+In the future, people will be able to acquire PIC tokens, while the project intends to gradually build an investment portfolio using funds raised through public token distribution.
 
 The long-term objective is to establish a professionally managed investment fund that invests in productive sectors of the global economy.
 
