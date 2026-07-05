@@ -10,6 +10,12 @@ A designated portion of the total PIC supply assigned to a specific purpose, suc
 
 ---
 
+## Ecosystem
+
+The complete structure of the PICoin Project, including its digital asset, wallets, documentation, governance, and long-term development.
+
+---
+
 ## GitHub Wiki
 
 The official online documentation of the PICoin Project, containing project information, technical explanations, and reference materials.
