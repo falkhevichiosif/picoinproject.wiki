@@ -92,9 +92,9 @@ This includes:
 
 ------------------------------------------------------------------------
 
-## Community
+## Volunteer Allocation
 
-Community participation is an important part of the project.
+The Volunteer allocation supports community participation.
 
 Volunteer allocations may reward contributors who support documentation,
 translations, education, testing, and community growth.
