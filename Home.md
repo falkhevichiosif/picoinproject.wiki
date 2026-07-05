@@ -87,8 +87,6 @@ thinking.
 
 ------------------------------------------------------------------------
 
-...
-
 ## Quick Links
 
 - 🌐 Website — <https://picoinproject.org>
