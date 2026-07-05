@@ -16,7 +16,7 @@
 
 ## A Long-Term Investment Project
 
-PICoin is an open financial project that aims to make long-term
+PICoin is an open-source investment project that aims to make long-term
 investing simple, transparent, and accessible to everyone.
 
 The project is intended for people who prefer to think in years and
@@ -30,7 +30,7 @@ part of personal savings, a family investment strategy, or a financial
 gift for future generations.
 
 Imagine giving a child or grandchild a paper wallet containing PIC
-tokens. The real value of such a gift is not only the tokens themselves,
+tokens. The value of such a gift is not only the tokens themselves,
 but also the idea of patience, long-term thinking, and financial
 responsibility.
 
@@ -57,6 +57,7 @@ to everyone.
 
 PICoin is currently in the concept and documentation stage.
 
+PICoin is currently in the concept and documentation stage. No public token sale or fundraising is taking place at this time.
 Before any public release, the project focuses on building clear
 documentation, transparent architecture, and open technical
 specifications.
@@ -65,15 +66,15 @@ specifications.
 
 ## Explore the Documentation
 
--   About PICoin
--   Core Idea
--   Vision
--   How It Works
--   Tokenomics
--   Wallet Structure
--   Roadmap
--   FAQ
--   Glossary
+-   About PICoin - [[About PICoin]]
+-   Core Idea - [[Core Idea]]
+-   Vision - [[Vision]]
+-   How It Works - [[Vision]]
+-   Tokenomics - [[Tokenomics]]
+-   Wallet Structure - [[Wallet Structure]]
+-   Roadmap - [[Roadmap]]
+-   FAQ - [[FAQ]]
+-   Glossary - [[Glossary]]
 
 ------------------------------------------------------------------------
 
@@ -90,10 +91,10 @@ thinking.
 
 ## Quick Links
 
-- 🌐 Website
-- 📄 White Paper
-- 📚 GitHub Wiki
-- 💻 GitHub Repository
+- 🌐 Website — https://picoinproject.org
+- 📄 White Paper - [[White Paper]]
+- 📚 GitHub Wiki - [[White Paper]]
+- 💻 GitHub Repository — https://github.com/falkhevichiosif/picoinproject
 
 ---
 
