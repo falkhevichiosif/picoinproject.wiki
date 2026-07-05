@@ -73,8 +73,8 @@ specifications.
 - [[Tokenomics]]
 - [[Wallet Structure]]
 - [[Roadmap]]
-- [[FAQ]]
 - [[Glossary]]
+- [[FAQ]]
 
 ------------------------------------------------------------------------
 
