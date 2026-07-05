@@ -31,7 +31,6 @@ gift for future generations.
 
 Imagine giving a child or grandchild a paper wallet containing PIC
 tokens. The value of such a gift is not only the tokens themselves,
-
 but also the idea of patience, long-term thinking, and financial
 responsibility.
 
