@@ -6,7 +6,7 @@ Frequently Asked Questions about PICoin.
 
 ## What is PICoin?
 
-PICoin is a long-term investment token built on the Stellar network.
+PICoin is a digital asset built on the Stellar network to support a long-term investment project.
 
 Its goal is to make participation in global investments simple, transparent, and accessible.
 
@@ -47,9 +47,9 @@ No additional tokens are planned.
 
 ## How are the tokens distributed?
 
-The supply is divided between:
+The total supply is allocated to:
 
-* ICO
+* ICO allocation
 * Treasury
 * Team
 * Volunteers
@@ -80,7 +80,7 @@ Every transaction is permanently recorded on the Stellar blockchain and can be v
 
 Yes.
 
-Project documentation is publicly available on GitHub.
+Project documentation is publicly available on GitHub. Development is carried out openly, and community feedback is welcome.
 
 ---
 
@@ -116,4 +116,3 @@ Like any investment-related asset, participation involves risk.
 
 ← [[Roadmap]] | [[Documentation Index]] →
 
-*Last updated: June 2026*
