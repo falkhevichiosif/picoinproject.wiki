@@ -23,8 +23,8 @@ If you are new to PICoin, begin with these pages:
 - [[Tokenomics]]
 - [[Wallet Structure]]
 - [[Roadmap]]
-- [[FAQ]]
 - [[Glossary]]
+- [[FAQ]]
 
 ## White Paper
 
