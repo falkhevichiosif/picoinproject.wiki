@@ -1,6 +1,6 @@
 # PICoin Project Style Guide
 
-**Version 1.1**
+**Version 1.2**
 
 The Style Guide defines the writing and documentation standards for the PICoin Project.
 
@@ -76,6 +76,28 @@ Avoid speculative statements.
 
 Do not describe future plans as completed facts.
 
+Avoid subjective adjectives such as **"revolutionary"**, **"unique"**, **"best"**, or **"world-class"** unless they are objectively verifiable.
+
+---
+
+## Avoid Repetition
+
+Do not repeat the same explanation on multiple pages.
+
+If a topic is explained elsewhere, provide a brief summary and link to the relevant page.
+
+Keep each page focused on its primary subject.
+
+---
+
+## Use Present Tense
+
+Describe existing features in the present tense.
+
+Describe planned features in the future tense.
+
+Avoid mixing present and future descriptions within the same section.
+
 ---
 
 # Official Project Name
@@ -131,6 +153,18 @@ Use the same terminology consistently across the GitHub Wiki, website, White Pap
 
 ---
 
+# Abbreviations
+
+Spell out a term the first time it appears if it may be unfamiliar.
+
+Example:
+
+**Initial Coin Offering (ICO)**
+
+Afterward, the abbreviation may be used consistently.
+
+---
+
 # Headings
 
 Use Title Case for all headings.
@@ -182,11 +216,27 @@ Use absolute URLs only when required.
 
 ---
 
+# Cross-References
+
+When a concept is explained in detail on another page, use a link instead of repeating the full explanation.
+
+Cross-references improve readability and simplify future maintenance.
+
+---
+
 # Lists
 
 Use bullet lists whenever possible.
 
 Keep list items short and consistent.
+
+---
+
+# Tables
+
+Use tables only when they improve readability.
+
+Avoid using tables for simple lists.
 
 ---
 
@@ -215,7 +265,7 @@ Example:
 
 Most Wiki pages should follow this structure:
 
-```
+```text
 # Title
 
 Short introduction
@@ -281,6 +331,6 @@ This guide applies to:
 
 # Document Status
 
-**Version:** 1.1
+**Version:** 1.2
 
 **Last updated:** July 2026
