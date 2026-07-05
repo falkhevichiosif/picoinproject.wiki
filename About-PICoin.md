@@ -2,7 +2,7 @@
 
 ## What is PICoin?
 
-PICoin is an open financial project that aims to make long-term investing simple and accessible to everyone.
+PICoin is an open-source investment project that aims to make long-term investing simple, transparent, and accessible to everyone.
 
 It is designed for people who think in decades rather than days.
 
@@ -15,7 +15,6 @@ Rather than focusing on short-term speculation, PICoin is designed to help peopl
 ---
 
 ## Mission
-
 
 To make long-term investing accessible to anyone with an Internet connection.
 
@@ -63,6 +62,7 @@ PICoin is not:
 * a guarantee of profit.
 
 ---
+
 ## Open Project
 
 PICoin is developed as an open-source project.
