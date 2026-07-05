@@ -16,7 +16,7 @@ We envision a future where:
 * Investing is simple and transparent.
 * Long-term thinking is valued over short-term speculation.
 * Financial opportunities are accessible worldwide.
-* People's wealth grows alongside the global economy.
+* People have the opportunity to participate in the growth of the global economy.
 
 ## Why This Matters
 
