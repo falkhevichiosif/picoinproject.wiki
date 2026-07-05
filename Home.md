@@ -92,8 +92,8 @@ thinking.
 ## Quick Links
 
 - 🌐 Website — https://picoinproject.org
-- 📄 White Paper — https://github.com/falkhevichiosif/picoinproject/blob/main/ROADMAP.md
-- 📚 GitHub Wiki — [[[White Paper]]](https://github.com/falkhevichiosif/picoinproject/wiki
+- 📄 White Paper — https://github.com/falkhevichiosif/picoinproject/blob/main/docs/whitepaper.md
+- 📚 GitHub Wiki — https://github.com/falkhevichiosif/picoinproject/wiki
 - 💻 GitHub Repository — https://github.com/falkhevichiosif/picoinproject
 
 ---
