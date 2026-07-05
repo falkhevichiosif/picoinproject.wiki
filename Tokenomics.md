@@ -80,7 +80,7 @@ Funds raised during the ICO are planned to support:
 ## Team Allocation
 
 The Team allocation supports the long-term contributors responsible for
-building and maintaining the PICoin project.
+building and maintaining the PICoin Project.
 
 This includes:
 
