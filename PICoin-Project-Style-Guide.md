@@ -133,19 +133,21 @@ Use **PICoin** when referring to the project's digital asset.
 
 Use **PIC** only as the Stellar asset code.
 
+Do not use these terms interchangeably.
+
 Always use:
 
-- PICoin Project
-- PICoin
-- PIC
-- Stellar Network
-- Issuer Wallet
-- ICO Wallet
-- Treasury
-- Reserve
-- White Paper
-- GitHub Wiki
-- stellar.toml
+* PICoin Project
+* PICoin
+* PIC
+* Stellar Network
+* Issuer Wallet
+* ICO Wallet
+* Treasury
+* Reserve
+* White Paper
+* GitHub Wiki
+* stellar.toml
 
 Avoid unnecessary synonyms for key project terms.
 
