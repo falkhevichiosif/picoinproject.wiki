@@ -12,7 +12,7 @@ Every token has a defined purpose.
 
 ------------------------------------------------------------------------
 
-# Total Supply
+## Total Supply
 
 **Maximum Supply**
 
@@ -38,12 +38,11 @@ wallets.
   Stellar Org             10B PIC
   Stellar Reserve         55B PIC
 
-Each allocation serves a specific role within the PICoin ecosystem. The
-purpose of every wallet is described in the following sections.
+Each allocation serves a specific purpose within the PICoin ecosystem. The role of each allocation is described in the following sections.
 
 ------------------------------------------------------------------------
 
-# Treasury
+## Treasury
 
 The Treasury wallet supports the long-term development of the project.
 
@@ -62,7 +61,7 @@ The release schedule is determined by the project's long-term strategy.
 
 ------------------------------------------------------------------------
 
-# ICO Allocation
+## ICO Allocation
 
 The ICO allocation is intended to form the initial capital of the
 project.
@@ -77,7 +76,7 @@ Funds raised during the ICO are planned to support:
 
 ------------------------------------------------------------------------
 
-# Team Allocation
+## Team Allocation
 
 The Team allocation supports the long-term contributors responsible for
 building and maintaining the PICoin project.
@@ -92,7 +91,7 @@ This includes:
 
 ------------------------------------------------------------------------
 
-# Community
+## Community
 
 Community participation is an important part of the project.
 
@@ -101,7 +100,7 @@ translations, education, testing, and community growth.
 
 ------------------------------------------------------------------------
 
-# Reserve
+## Reserve
 
 The Reserve wallet provides additional stability for the ecosystem.
 
@@ -110,7 +109,7 @@ long-term stability of the PICoin ecosystem.
 
 ------------------------------------------------------------------------
 
-# Transparency
+## Transparency
 
 All primary wallets are publicly visible on the Stellar blockchain.
 
@@ -119,7 +118,7 @@ transparency one of the fundamental principles of PICoin.
 
 ------------------------------------------------------------------------
 
-# Economic Principles
+## Economic Principles
 
 The PICoin economy is based on several simple principles:
 
