@@ -2,7 +2,7 @@
 
 ## What is PICoin?
 
-PICoin is an open financial project that aims to make long-term investing simple and accessible for everyone.
+PICoin is an open financial project that aims to make long-term investing simple and accessible to everyone.
 
 It is designed for people who think in decades rather than days.
 
@@ -65,7 +65,7 @@ PICoin is not:
 ---
 ## Open Project
 
-PICoin is developed openly.
+PICoin is developed as an open-source project.
 
 Its documentation, development progress, and technical information are publicly available. Community feedback and contributions are welcome.
 
@@ -73,10 +73,10 @@ Its documentation, development progress, and technical information are publicly 
 
 ## Quick Links
 
-* 🌐 Website
-* 📄 White Paper
-* 📚 GitHub Wiki
-* 💻 GitHub Repository
+- 🌐 Website — <https://picoinproject.org>
+- 📄 White Paper — <https://github.com/falkhevichiosif/picoinproject/blob/main/docs/whitepaper.md>
+- 📚 GitHub Wiki — <https://github.com/falkhevichiosif/picoinproject/wiki>
+- 💻 GitHub Repository — <https://github.com/falkhevichiosif/picoinproject>
 
 ---
 
