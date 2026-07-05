@@ -29,17 +29,18 @@ wallets.
 
 **Total Supply:** **750,000,000,000 PIC**
 
-  Allocation               Amount
-  -------------------- ----------
-  Stellar ICO            300B PIC
-  Stellar Treasury       300B PIC
-  Stellar MyTeam          75B PIC
-  Stellar Volunteers      10B PIC
-  Stellar Org             10B PIC
-  Stellar Reserve         55B PIC
+| Allocation | Amount |
+|------------|-------:|
+| PICoin ICO | 300B PIC |
+| PICoin Treasury | 300B PIC |
+| PICoin MyTeam | 75B PIC |
+| PICoin Volunteers | 10B PIC |
+| PICoin Org | 10B PIC |
+| PICoin Reserve | 55B PIC |
 
-Each allocation serves a specific purpose within the PICoin ecosystem. The role of each allocation is described in the following sections.
+Each allocation serves a specific purpose within the PICoin ecosystem.
 
+The purpose of each allocation is described in the following sections.
 ------------------------------------------------------------------------
 
 ## Treasury
