@@ -37,7 +37,7 @@ PICoin is guided by the following principles:
 
 ## Long-Term Goal
 
-The long-term goal of PICoin is to build a trusted investment ecosystem where people can steadily accumulate value over decades instead of relying on short-term market speculation.
+The long-term goal of PICoin is to build a trusted investment ecosystem that enables people to participate in long-term investing instead of relying on short-term market speculation.
 
 ---
 
