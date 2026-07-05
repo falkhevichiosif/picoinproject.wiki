@@ -33,7 +33,7 @@ These include:
 * Organization
 * Reserve
 
-The allocation rules are defined in the project's Tokenomics.
+The allocation rules are defined in [[Tokenomics]].
 
 ---
 
