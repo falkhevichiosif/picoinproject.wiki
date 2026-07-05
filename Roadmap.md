@@ -1,6 +1,6 @@
 # Roadmap
 
-The PICoin Project Roadmap outlines the planned development stages and long-term direction of the project.
+The PICoin Project Roadmap outlines the planned development stages and long-term direction of the PICoin ecosystem.
 
 The complete development plan is available in the official document:
 
